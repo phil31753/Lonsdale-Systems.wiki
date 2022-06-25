@@ -1,6 +1,6 @@
 ### Essential Techniques for Agile and Waterfall Teams
 
-[Download .docx](https://github.com/phil31753/lonsdalesystems/raw/main/Testing%20Requirements.docx)
+[ [Download MS Word](https://github.com/phil31753/lonsdalesystems/raw/main/Testing%20Requirements.docx) ]
 
 ## Course Overview
 
