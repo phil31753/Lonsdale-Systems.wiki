@@ -11,7 +11,7 @@ The relationship between software requirements and testing is a central theme of
 
 The course explains the different approaches that agile and waterfall teams can follow, and highlights where a common approach works for both. Participants will leave the course with a better understanding of how to capture stakeholder expectations and how to check that a software solution meets their expectations.
 
-Previous versions of this course were called Requirements Based Testing and Requirements Verification.
+Previous versions of this course were called _Requirements Based Testing_ and _Requirements Verification_.
 
 ## Course Features
 
