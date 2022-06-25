@@ -1,5 +1,7 @@
 ### Essential Techniques for Agile and Waterfall Teams
 
+[Download .docx](https://github.com/phil31753/lonsdalesystems/raw/main/Testing%20Requirements.docx)
+
 ## Course Overview
 
 This course is for agile and waterfall teams who want to improve their ability to meet stakeholder expectations. It focuses on three ways this can be achieved by:
