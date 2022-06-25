@@ -2,7 +2,10 @@
 
 ## Course Overview
 
-This course is for agile and waterfall teams who want to improve their ability to meet stakeholder expectations. It focuses on three ways this can be achieved: by checking that the solution requirements will satisfy stakeholder needs; by checking that the team is implementing the solution accurately; and by checking that the team has implemented a suitable solution.
+This course is for agile and waterfall teams who want to improve their ability to meet stakeholder expectations. It focuses on three ways this can be achieved:
+- by checking that the solution requirements will satisfy stakeholder needs
+- by checking that the team is implementing the solution accurately
+- by checking that the team has implemented a suitable solution.
 
 Central to the course is the relationship between software requirements and testing - sometimes known as Requirements Based Testing or Test Driven Requirements. The course explains the different approaches that agile and waterfall teams can follow, and highlights where a common approach works for both.
 
