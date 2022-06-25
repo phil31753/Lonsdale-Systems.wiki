@@ -2,14 +2,16 @@
 
 ## Course Overview
 
-This course is for agile and waterfall teams who want to improve their ability to meet stakeholder expectations. It focuses on three ways this can be achieved: by checking that the solution requirements WILL satisfy stakeholder needs; by checking that the team IS implementing the solution accurately; and by checking that the team HAS implemented a suitable solution.\
-\
-The relationship between software requirements and testing is a central theme of the course. Concepts such as Requirements Based Testing, Test Driven Requirements and Behaviour Driven Development (BDD) are explored and fully defined.\
-\
-The course explains the different approaches that agile and waterfall teams can follow, and highlights where a common approach works for both. Participants will leave the course with a better understanding of how to capture stakeholder expectations and how to check that a software solution meets their expectations.\
-\
-Previous versions of this course were called Requirements Based Testing and Requirements Verification.\
-\
+This course is for agile and waterfall teams who want to improve their ability to meet stakeholder expectations. It focuses on three ways this can be achieved:
+- by checking that the solution requirements WILL satisfy stakeholder needs
+- by checking that the team IS implementing the solution accurately
+- by checking that the team HAS implemented a suitable solution.
+
+The relationship between software requirements and testing is a central theme of the course. Concepts such as Requirements Based Testing, Test Driven Requirements and Behaviour Driven Development (BDD) are explored and fully defined.
+
+The course explains the different approaches that agile and waterfall teams can follow, and highlights where a common approach works for both. Participants will leave the course with a better understanding of how to capture stakeholder expectations and how to check that a software solution meets their expectations.
+
+Previous versions of this course were called Requirements Based Testing and Requirements Verification.
 
 ## Course Features
 
