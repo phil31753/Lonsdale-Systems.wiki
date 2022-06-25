@@ -1,6 +1,4 @@
-# Testing Requirements
-
-### Essential Techniques for Agile and Waterfall Teams
+## Essential Techniques for Agile and Waterfall Teams
 
 ## Course Overview
 
